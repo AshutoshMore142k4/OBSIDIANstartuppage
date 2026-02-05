@@ -13,7 +13,7 @@ const Download = () => {
           <div className="flex items-center">
             <div className="relative mr-6 flex-540 max-xl:flex-280 max-lg:flex256 max-md:flex-100">
               <div className="mb-10">
-                <h1 className="text-4xl font-bold text-p1">OBSIDIAN</h1>
+                <h1 className="text-4xl font-bold text-p1">11startups</h1>
               </div>
 
               <p className="body-1 mb-10 max-w-md">

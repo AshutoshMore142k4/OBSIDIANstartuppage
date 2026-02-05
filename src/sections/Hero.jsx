@@ -14,7 +14,7 @@ const Hero = () => {
               Modern Solutions
             </h1>
             <p className="max-w-440 mb-14 body-1 max-md:mb-10">
-              OBSIDIAN delivers comprehensive software development and IT consulting services to help businesses achieve digital transformation and operational excellence.
+              11startups delivers comprehensive software development and IT consulting services to help businesses achieve digital transformation and operational excellence.
             </p>
             <LinkScroll to="features" offset={-100} spy smooth>
               <Button icon="/images/zap.svg">Explore Our Services</Button>
