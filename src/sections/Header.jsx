@@ -41,7 +41,7 @@ const Header = () => {
     >
       <div className="container flex h-14 items-center max-lg:px-5">
         <a className="lg:hidden flex-1 cursor-pointer z-2">
-          <h1 className="text-2xl font-bold text-p1">OBSIDIAN</h1>
+          <h1 className="text-2xl font-bold text-p1">11startups</h1>
         </a>
 
         <div
@@ -69,7 +69,7 @@ const Header = () => {
                       "max-lg:hidden transition-transform duration-500 cursor-pointer",
                     )}
                   >
-                    <h1 className="text-3xl font-bold text-p1">OBSIDIAN</h1>
+                    <h1 className="text-3xl font-bold text-p1">11startups</h1>
                   </LinkScroll>
                 </li>
 

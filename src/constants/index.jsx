@@ -4,7 +4,7 @@ export const features = [
     icon: "/images/feature-1.png",
     caption: "Custom Software Development",
     title: "Tailored Solutions for Your Business",
-    text: "OBSIDIAN specializes in developing custom software applications that align with your business objectives. Our team delivers scalable, maintainable solutions using industry best practices and cutting-edge technologies.",
+    text: "11startups specializes in developing custom software applications that align with your business objectives. Our team delivers scalable, maintainable solutions using industry best practices and cutting-edge technologies.",
     button: {
       icon: "/images/magictouch.svg",
       title: "View Case Studies",
@@ -15,7 +15,7 @@ export const features = [
     icon: "/images/feature-2.png",
     caption: "Enterprise Security & Compliance",
     title: "Protecting Your Digital Assets",
-    text: "Security is paramount in our development process. OBSIDIAN implements enterprise-grade security measures, ensuring regulatory compliance and protecting your sensitive business data with advanced encryption and access controls.",
+    text: "Security is paramount in our development process. 11startups implements enterprise-grade security measures, ensuring regulatory compliance and protecting your sensitive business data with advanced encryption and access controls.",
     button: {
       icon: "/images/docs.svg",
       title: "Security Overview",
@@ -49,13 +49,13 @@ export const details = [
 export const faq = [
   {
     id: "0",
-    question: "What software development services does OBSIDIAN provide?",
+    question: "What software development services does 11startups provide?",
     answer:
-      "OBSIDIAN offers comprehensive software development services including custom application development, enterprise solutions, cloud migration, API integration, and legacy system modernization. Our experienced team works with modern technology stacks to deliver robust, scalable solutions.",
+      "11startups offers comprehensive software development services including custom application development, enterprise solutions, cloud migration, API integration, and legacy system modernization. Our experienced team works with modern technology stacks to deliver robust, scalable solutions.",
   },
   {
     id: "1",
-    question: "Can OBSIDIAN integrate with our existing enterprise systems?",
+    question: "Can 11startups integrate with our existing enterprise systems?",
     answer:
       "Yes, we specialize in enterprise integration services. Our team has extensive experience integrating with various platforms, databases, and third-party APIs. We ensure seamless data flow and system interoperability while maintaining security and performance standards.",
   },
@@ -63,7 +63,7 @@ export const faq = [
     id: "2",
     question: "What is your development methodology?",
     answer:
-      "OBSIDIAN follows Agile and DevOps methodologies to ensure iterative development, continuous integration, and rapid delivery. We maintain transparent communication throughout the project lifecycle and provide regular progress updates to stakeholders.",
+      "11startups follows Agile and DevOps methodologies to ensure iterative development, continuous integration, and rapid delivery. We maintain transparent communication throughout the project lifecycle and provide regular progress updates to stakeholders.",
   },
   {
     id: "3",
@@ -75,13 +75,13 @@ export const faq = [
     id: "4",
     question: "Do you offer enterprise and corporate service packages?",
     answer:
-      "Yes, OBSIDIAN provides customized enterprise packages that include dedicated development teams, priority support, and comprehensive service offerings. We work with organizations of all sizes to deliver solutions that scale with your business.",
+      "Yes, 11startups provides customized enterprise packages that include dedicated development teams, priority support, and comprehensive service offerings. We work with organizations of all sizes to deliver solutions that scale with your business.",
   },
   {
     id: "5",
-    question: "How does OBSIDIAN handle data security and compliance?",
+    question: "How does 11startups handle data security and compliance?",
     answer:
-      "Data security is our top priority. We implement industry-standard security protocols, encryption, and access controls. OBSIDIAN ensures compliance with relevant regulations including GDPR, HIPAA, and SOC 2, depending on your industry requirements.",
+      "Data security is our top priority. We implement industry-standard security protocols, encryption, and access controls. 11startups ensures compliance with relevant regulations including GDPR, HIPAA, and SOC 2, depending on your industry requirements.",
   },
   {
     id: "6",
@@ -93,7 +93,7 @@ export const faq = [
     id: "7",
     question: "How do you onboard new development team members?",
     answer:
-      "OBSIDIAN follows a structured onboarding process that includes knowledge transfer, documentation review, and mentorship. We ensure new team members understand your business requirements and technical architecture before contributing to active projects.",
+      "11startups follows a structured onboarding process that includes knowledge transfer, documentation review, and mentorship. We ensure new team members understand your business requirements and technical architecture before contributing to active projects.",
   },
   {
     id: "8",
@@ -105,7 +105,7 @@ export const faq = [
     id: "9",
     question: "What is your incident response and support process?",
     answer:
-      "OBSIDIAN maintains a 24/7 technical support team with defined escalation procedures. Critical issues receive immediate attention, and we provide regular status updates throughout the resolution process. All incidents are documented and reviewed for continuous improvement.",
+      "11startups maintains a 24/7 technical support team with defined escalation procedures. Critical issues receive immediate attention, and we provide regular status updates throughout the resolution process. All incidents are documented and reviewed for continuous improvement.",
   },
 ];
 
@@ -164,7 +164,7 @@ export const testimonials = [
     role: "CTO, GlobalTech Solutions",
     avatarUrl: "/images/testimonials/jessica-saunders.png",
     comment:
-      "OBSIDIAN's technical expertise and professional support have been exceptional. Their team consistently delivers high-quality solutions that exceed our expectations.",
+      "11startups's technical expertise and professional support have been exceptional. Their team consistently delivers high-quality solutions that exceed our expectations.",
   },
   {
     id: "1",
@@ -172,7 +172,7 @@ export const testimonials = [
     role: "Director of IT, Enterprise Capital",
     avatarUrl: "/images/testimonials/mark-erixon.png",
     comment:
-      "Working with OBSIDIAN has transformed our digital infrastructure. Their strategic approach and technical proficiency have positioned us for sustained growth.",
+      "Working with 11startups has transformed our digital infrastructure. Their strategic approach and technical proficiency have positioned us for sustained growth.",
   },
   {
     id: "2",
@@ -180,7 +180,7 @@ export const testimonials = [
     role: "Operations Manager, Cyberleap",
     avatarUrl: "/images/testimonials/melanie-hurst.png",
     comment:
-      "The implementation process was seamless and professional. OBSIDIAN's commitment to understanding our business requirements resulted in a solution that precisely meets our needs.",
+      "The implementation process was seamless and professional. 11startups's commitment to understanding our business requirements resulted in a solution that precisely meets our needs.",
   },
   {
     id: "3",
@@ -188,7 +188,7 @@ export const testimonials = [
     role: "VP Engineering, Cyberleap",
     avatarUrl: "/images/testimonials/alicia-barker.png",
     comment:
-      "OBSIDIAN's analytics and reporting capabilities have provided invaluable business intelligence. Their solutions have significantly enhanced our decision-making processes.",
+      "11startups's analytics and reporting capabilities have provided invaluable business intelligence. Their solutions have significantly enhanced our decision-making processes.",
   },
   {
     id: "4",
@@ -196,7 +196,7 @@ export const testimonials = [
     role: "Project Lead, TechFlow Systems",
     avatarUrl: "/images/testimonials/becky-snider.png",
     comment:
-      "Partnering with OBSIDIAN has proven to be a strategic advantage. Their professional service delivery and technical excellence have delivered measurable results for our organization.",
+      "Partnering with 11startups has proven to be a strategic advantage. Their professional service delivery and technical excellence have delivered measurable results for our organization.",
   },
   {
     id: "5",
@@ -204,7 +204,7 @@ export const testimonials = [
     role: "Chief Information Officer, Enterprise Capital",
     avatarUrl: "/images/testimonials/jim-bradley.png",
     comment:
-      "OBSIDIAN's solutions have fundamentally improved our operational efficiency. Their enterprise-grade approach and commitment to excellence make them an invaluable technology partner.",
+      "11startups's solutions have fundamentally improved our operational efficiency. Their enterprise-grade approach and commitment to excellence make them an invaluable technology partner.",
   },
 ];
 
